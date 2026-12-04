@@ -13,6 +13,7 @@ Here you'll find community contributions to the Gotify project.
 - [mrspartak/gotify-dc](https://github.com/mrspartak/gotify-dc) 3 steps deploy with docker-compose `gotify/server` + Nginx.
 - [mskian/gotify-apache](https://github.com/mskian/gotify-apache) Install and Configure Gotify without Docker in Apache Server.
 - [render-examples/gotify-server](https://github.com/render-examples/gotify-server) A guide to deploying `gotify/server` on [Render](https://render.com).
+- [Weeny Cloud Gotify guide](https://weeny.cloud/recipes/gotify) - A guide to deploying `gotify/server` on Weeny Cloud with persistent SQLite storage.
 - [YunoHost-Apps/gotify_ynh](https://github.com/YunoHost-Apps/gotify_ynh) `gotify/server` as package for [YunoHost](https://yunohost.org).
 
 ## Libraries
