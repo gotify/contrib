@@ -16,6 +16,7 @@ Here you'll find community contributions to the Gotify project.
 
 ## Hosting (third-party)
 
+- [getfigala/templates](https://github.com/getfigala/templates/tree/main/gotify) A template for deploying `gotify/server` with a PostgreSQL database on [Figala](https://figala.dev/templates/gotify).
 - [render-examples/gotify-server](https://github.com/render-examples/gotify-server) A guide to deploying `gotify/server` on [Render](https://render.com).
 - [Weeny Cloud Gotify guide](https://weeny.cloud/recipes/gotify) A guide to deploying `gotify/server` on Weeny Cloud with persistent SQLite storage.
 
