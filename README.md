@@ -17,6 +17,7 @@ Here you'll find community contributions to the Gotify project.
 ## Hosting (third-party)
 
 - [render-examples/gotify-server](https://github.com/render-examples/gotify-server) A guide to deploying `gotify/server` on [Render](https://render.com).
+- [Simafri Gotify guide](https://www.simafri.com/en/guides/self-host-gotify/) A guide to deploying `gotify/server` on a managed VPS with Docker Compose, HTTPS, backups and updates.
 - [Weeny Cloud Gotify guide](https://weeny.cloud/recipes/gotify) A guide to deploying `gotify/server` on Weeny Cloud with persistent SQLite storage.
 
 ## Libraries
