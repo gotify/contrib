@@ -16,6 +16,7 @@ Here you'll find community contributions to the Gotify project.
 
 ## Hosting (third-party)
 
+- [PlayNHost](https://playnhost.com/apps/gotify/) Managed hosting for `gotify/server`, installed on its own server with HTTPS and nightly backups. Plugins are switched off.
 - [render-examples/gotify-server](https://github.com/render-examples/gotify-server) A guide to deploying `gotify/server` on [Render](https://render.com).
 - [Weeny Cloud Gotify guide](https://weeny.cloud/recipes/gotify) A guide to deploying `gotify/server` on Weeny Cloud with persistent SQLite storage.
 
